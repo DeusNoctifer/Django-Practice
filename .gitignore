@@ -1,0 +1,7 @@
+# Django
+__pycache__/
+
+# Variables y carpetas de entorno virtual
+venv
+env
+.env
